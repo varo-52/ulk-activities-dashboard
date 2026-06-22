@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+venv/
+.env
+.env.*
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.sqlite3
+pgpass.conf
